@@ -1,0 +1,14 @@
+name = "cifem-assessoria"
+main = "worker.js"
+compatibility_date = "2026-12-26"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "LEADS"
+id = "958effe7517b427889d904ffe9d975f2"
+
+
+
+
+
+
